@@ -1,5 +1,7 @@
 # Ant Skill Creator
 
+![Supports](https://img.shields.io/badge/Supports-Claude%20Code%20%7C%20Open%20Code%20%7C%20Cursor%20%7C%20OpenClaw-blue)
+
 一个平台无关的技能创建工具，用于创建、测试和改进AI代理技能。
 
 ## 目录
